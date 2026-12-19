@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="forsaken"
+version="0.1.0"
+displayName="Forsaken Minecraft"
+authors="Mod project"
+description='''Guest 1337 from Forsaken: parry, punch and 3 second stun.'''
+
+[[dependencies.forsaken]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.forsaken]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
